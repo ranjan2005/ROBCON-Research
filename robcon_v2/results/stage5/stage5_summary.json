@@ -1,0 +1,186 @@
+{
+  "stratified_generalization": {
+    "by_dataset": {
+      "COCO": {
+        "n": 900,
+        "ACC": 0.4428,
+        "ACC_ci": [
+          0.4255,
+          0.4598
+        ],
+        "RC": 0.1393,
+        "graph_F1": 0.4455,
+        "dep_violation_rate": 0.0
+      },
+      "Flickr30k": {
+        "n": 900,
+        "ACC": 0.407,
+        "ACC_ci": [
+          0.3892,
+          0.4256
+        ],
+        "RC": 0.1776,
+        "graph_F1": 0.3602,
+        "dep_violation_rate": 0.0
+      },
+      "NoCaps": {
+        "n": 900,
+        "ACC": 0.3802,
+        "ACC_ci": [
+          0.3635,
+          0.3978
+        ],
+        "RC": 0.1188,
+        "graph_F1": 0.3705,
+        "dep_violation_rate": 0.0
+      },
+      "Winoground": {
+        "n": 900,
+        "ACC": 0.3876,
+        "ACC_ci": [
+          0.3709,
+          0.4054
+        ],
+        "RC": 0.1143,
+        "graph_F1": 0.3578,
+        "dep_violation_rate": 0.0
+      }
+    },
+    "by_nocaps_domain": {
+      "in-domain": {
+        "n": 60,
+        "ACC": 0.3075,
+        "ACC_ci": [
+          0.2431,
+          0.3698
+        ],
+        "RC": 0.0579,
+        "graph_F1": 0.3049,
+        "dep_violation_rate": 0.0
+      },
+      "out-domain": {
+        "n": 840,
+        "ACC": 0.3854,
+        "ACC_ci": [
+          0.3687,
+          0.4022
+        ],
+        "RC": 0.1232,
+        "graph_F1": 0.3752,
+        "dep_violation_rate": 0.0
+      },
+      "seen": {
+        "n": 2700,
+        "ACC": 0.4125,
+        "ACC_ci": [
+          0.4025,
+          0.422
+        ],
+        "RC": 0.1437,
+        "graph_F1": 0.3878,
+        "dep_violation_rate": 0.0
+      }
+    },
+    "by_visibility": {
+      "prominent": {
+        "n": 3600,
+        "ACC": 0.4044,
+        "ACC_ci": [
+          0.3961,
+          0.4131
+        ],
+        "RC": 0.1375,
+        "graph_F1": 0.3835,
+        "dep_violation_rate": 0.0
+      }
+    },
+    "by_complexity": {
+      "Compositional": {
+        "n": 1152,
+        "ACC": 0.3882,
+        "ACC_ci": [
+          0.3764,
+          0.3989
+        ],
+        "RC": 0.1318,
+        "graph_F1": 0.2424,
+        "dep_violation_rate": 0.0
+      },
+      "High": {
+        "n": 1020,
+        "ACC": 0.398,
+        "ACC_ci": [
+          0.3849,
+          0.411
+        ],
+        "RC": 0.1352,
+        "graph_F1": 0.2824,
+        "dep_violation_rate": 0.0
+      },
+      "Low": {
+        "n": 1218,
+        "ACC": 0.4282,
+        "ACC_ci": [
+          0.4093,
+          0.4487
+        ],
+        "RC": 0.156,
+        "graph_F1": 0.5789,
+        "dep_violation_rate": 0.0
+      },
+      "Medium": {
+        "n": 210,
+        "ACC": 0.3865,
+        "ACC_ci": [
+          0.3518,
+          0.4202
+        ],
+        "RC": 0.073,
+        "graph_F1": 0.5151,
+        "dep_violation_rate": 0.0
+      }
+    }
+  },
+  "model_dataset_attack_anova": {
+    "intercept": {
+      "coef": 0.50471,
+      "t": 23.1907,
+      "p_value": 0.0
+    },
+    "beta_M": {
+      "coef": -0.015764,
+      "t": -3.8669,
+      "p_value": 0.00011216304535266453
+    },
+    "beta_D": {
+      "coef": -0.048008,
+      "t": -4.1269,
+      "p_value": 3.760666498053844e-05
+    },
+    "beta_A": {
+      "coef": 0.005301,
+      "t": 0.3145,
+      "p_value": 0.7531843000198373
+    },
+    "beta_MD": {
+      "coef": 0.00523,
+      "t": 2.4003,
+      "p_value": 0.016434061997227634
+    },
+    "beta_MA": {
+      "coef": -0.001288,
+      "t": -0.4078,
+      "p_value": 0.6834517352461118
+    },
+    "beta_DA": {
+      "coef": 0.018107,
+      "t": 2.0095,
+      "p_value": 0.0445620193123788
+    },
+    "beta_MDA": {
+      "coef": -0.002861,
+      "t": -1.6949,
+      "p_value": 0.09017435009544816
+    }
+  }
+}

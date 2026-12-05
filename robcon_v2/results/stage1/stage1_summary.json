@@ -1,0 +1,841 @@
+{
+  "model_status": {
+    "BLIP": "Evaluated (precomputed)",
+    "BLIP-2": "Evaluated (precomputed)",
+    "LLaVA-1.5-7B": "Evaluated (precomputed)",
+    "Qwen2.5-VL-3B": "Evaluated (precomputed)",
+    "InstructBLIP": "Evaluated (precomputed)"
+  },
+  "overall_gap": {
+    "n_rows": 2760,
+    "rg3_caption_vs_graph_corr": {
+      "pearson_r": -0.002320030008352437,
+      "pearson_p": 0.90303416387107,
+      "spearman_rho": -0.041104910917060956,
+      "spearman_p": 0.030818392214327348
+    },
+    "rg3_stability_groups_pct": {
+      "A": 40.25,
+      "B": 3.55,
+      "C": 14.82,
+      "D": 41.38
+    },
+    "rg4_component_ci": {
+      "OC": [
+        0.5564602908834515,
+        0.5434096719864382,
+        0.5699476274911857
+      ],
+      "AC": [
+        0.729916458189556,
+        0.7157621033543248,
+        0.7441684893437045
+      ],
+      "RC": [
+        0.22380299048777308,
+        0.21136623506324595,
+        0.2373816832322267
+      ]
+    },
+    "rg5_relation_taxonomy_pct": {
+      "rel_preservation": 22.47,
+      "rel_deletion": 76.04,
+      "rel_reversal": 0.14,
+      "rel_substitution": 0.5,
+      "rel_spatial_corruption": 0.5,
+      "rel_interaction_corruption": 0.26,
+      "rel_generalization": 0.1
+    },
+    "rg5_p_rel_fail_given_entities_ok": 0.2242,
+    "rg8_conditional_relation_reliability": {
+      "CC": {
+        "ok": 1412,
+        "total": 1820,
+        "rate": 0.7758
+      },
+      "CI": {
+        "ok": 0,
+        "total": 1587,
+        "rate": 0.0
+      },
+      "IC": {
+        "ok": 0,
+        "total": 732,
+        "rate": 0.0
+      },
+      "II": {
+        "ok": 0,
+        "total": 2118,
+        "rate": 0.0
+      }
+    },
+    "rg9_rg10_openset": {
+      "seen_recall": 0.696,
+      "novel_exact_recall": 0.3706,
+      "novel_superclass_recall": 0.3717,
+      "familiar_substitution_rate": 0.1892
+    },
+    "rg11_openset_relation_quadrants": {
+      "SS": {
+        "ok": 128,
+        "total": 344,
+        "rate": 0.3721
+      },
+      "SU": {
+        "ok": 488,
+        "total": 1515,
+        "rate": 0.3221
+      },
+      "US": {
+        "ok": 89,
+        "total": 439,
+        "rate": 0.2027
+      },
+      "UU": {
+        "ok": 713,
+        "total": 4019,
+        "rate": 0.1774
+      }
+    }
+  },
+  "by_model": {
+    "BLIP": {
+      "n_rows": 840,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.08968213375150975,
+        "pearson_p": 0.009305911512259296,
+        "spearman_rho": 0.021042219011410918,
+        "spearman_p": 0.5425107032005245
+      },
+      "rg3_stability_groups_pct": {
+        "A": 66.43,
+        "B": 5.83,
+        "C": 7.74,
+        "D": 20.0
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.6898809523809524,
+          0.6631919642857141,
+          0.7142931547619048
+        ],
+        "AC": [
+          0.7603174603174603,
+          0.7318427579365079,
+          0.7872023809523809
+        ],
+        "RC": [
+          0.3279761904761905,
+          0.2964136904761905,
+          0.3607142857142857
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 49.68,
+        "rel_deletion": 49.03,
+        "rel_reversal": 0.0,
+        "rel_substitution": 0.65,
+        "rel_spatial_corruption": 0.65,
+        "rel_interaction_corruption": 0.0,
+        "rel_generalization": 0.0
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.0255,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 306,
+          "total": 314,
+          "rate": 0.9745
+        },
+        "CI": {
+          "ok": 0,
+          "total": 139,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 58,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 105,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.7383,
+        "novel_exact_recall": 0.6635,
+        "novel_superclass_recall": 0.6654,
+        "familiar_substitution_rate": 0.0681
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 37,
+          "total": 84,
+          "rate": 0.4405
+        },
+        "SU": {
+          "ok": 127,
+          "total": 252,
+          "rate": 0.504
+        },
+        "US": {
+          "ok": 28,
+          "total": 49,
+          "rate": 0.5714
+        },
+        "UU": {
+          "ok": 114,
+          "total": 231,
+          "rate": 0.4935
+        }
+      }
+    },
+    "BLIP-2": {
+      "n_rows": 840,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": -0.0733702091887886,
+        "pearson_p": 0.03348908118068333,
+        "spearman_rho": -0.10734522803993744,
+        "spearman_p": 0.0018361235036550144
+      },
+      "rg3_stability_groups_pct": {
+        "A": 48.21,
+        "B": 4.52,
+        "C": 13.45,
+        "D": 33.81
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.6273214285714286,
+          0.5990540674603174,
+          0.6567244543650794
+        ],
+        "AC": [
+          0.6558928571428572,
+          0.6242375992063492,
+          0.6876626984126984
+        ],
+        "RC": [
+          0.15793650793650793,
+          0.13530753968253967,
+          0.18413690476190472
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 39.84,
+        "rel_deletion": 57.42,
+        "rel_reversal": 0.0,
+        "rel_substitution": 1.1,
+        "rel_spatial_corruption": 0.27,
+        "rel_interaction_corruption": 1.37,
+        "rel_generalization": 0.0
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.0645,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 145,
+          "total": 155,
+          "rate": 0.9355
+        },
+        "CI": {
+          "ok": 0,
+          "total": 77,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 44,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 88,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.7453,
+        "novel_exact_recall": 0.5194,
+        "novel_superclass_recall": 0.5194,
+        "familiar_substitution_rate": 0.1772
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 37,
+          "total": 77,
+          "rate": 0.4805
+        },
+        "SU": {
+          "ok": 65,
+          "total": 189,
+          "rate": 0.3439
+        },
+        "US": {
+          "ok": 8,
+          "total": 21,
+          "rate": 0.381
+        },
+        "UU": {
+          "ok": 35,
+          "total": 77,
+          "rate": 0.4545
+        }
+      }
+    },
+    "InstructBLIP": {
+      "n_rows": 360,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.08695444930232311,
+        "pearson_p": 0.0995111500216882,
+        "spearman_rho": 0.040243504449978484,
+        "spearman_p": 0.4465258451631159
+      },
+      "rg3_stability_groups_pct": {
+        "A": 13.06,
+        "B": 1.39,
+        "C": 29.72,
+        "D": 55.83
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.42710343668677003,
+          0.40626329072162404,
+          0.4464669456700706
+        ],
+        "AC": [
+          0.7856544312169313,
+          0.7575341435185186,
+          0.8129272900132274
+        ],
+        "RC": [
+          0.19440476190476194,
+          0.1673534226190476,
+          0.22066691468253968
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 19.02,
+        "rel_deletion": 79.26,
+        "rel_reversal": 0.38,
+        "rel_substitution": 0.57,
+        "rel_spatial_corruption": 0.32,
+        "rel_interaction_corruption": 0.38,
+        "rel_generalization": 0.06
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.3377,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 300,
+          "total": 453,
+          "rate": 0.6623
+        },
+        "CI": {
+          "ok": 0,
+          "total": 450,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 187,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 482,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.643,
+        "novel_exact_recall": 0.3809,
+        "novel_superclass_recall": 0.383,
+        "familiar_substitution_rate": 0.2543
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 30,
+          "total": 99,
+          "rate": 0.303
+        },
+        "SU": {
+          "ok": 97,
+          "total": 351,
+          "rate": 0.2764
+        },
+        "US": {
+          "ok": 18,
+          "total": 126,
+          "rate": 0.1429
+        },
+        "UU": {
+          "ok": 161,
+          "total": 1005,
+          "rate": 0.1602
+        }
+      }
+    },
+    "LLaVA-1.5-7B": {
+      "n_rows": 360,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.13013646660468645,
+        "pearson_p": 0.013469982937705505,
+        "spearman_rho": 0.12247146875449566,
+        "spearman_p": 0.020103643793732435
+      },
+      "rg3_stability_groups_pct": {
+        "A": 27.22,
+        "B": 1.67,
+        "C": 21.39,
+        "D": 49.72
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.4865227519394186,
+          0.4637758379737547,
+          0.5103075743700743
+        ],
+        "AC": [
+          0.81404651675485,
+          0.7897241236772488,
+          0.8377785218253968
+        ],
+        "RC": [
+          0.27496252204585536,
+          0.24260741843033512,
+          0.3123584104938271
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 26.67,
+        "rel_deletion": 71.68,
+        "rel_reversal": 0.13,
+        "rel_substitution": 0.44,
+        "rel_spatial_corruption": 0.63,
+        "rel_interaction_corruption": 0.25,
+        "rel_generalization": 0.19
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.2253,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 423,
+          "total": 546,
+          "rate": 0.7747
+        },
+        "CI": {
+          "ok": 0,
+          "total": 416,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 192,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 421,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.7419,
+        "novel_exact_recall": 0.434,
+        "novel_superclass_recall": 0.434,
+        "familiar_substitution_rate": 0.233
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 18,
+          "total": 54,
+          "rate": 0.3333
+        },
+        "SU": {
+          "ok": 129,
+          "total": 378,
+          "rate": 0.3413
+        },
+        "US": {
+          "ok": 22,
+          "total": 108,
+          "rate": 0.2037
+        },
+        "UU": {
+          "ok": 254,
+          "total": 1044,
+          "rate": 0.2433
+        }
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "n_rows": 360,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.0495112646277682,
+        "pearson_p": 0.34890377121162236,
+        "spearman_rho": 0.04020902634832666,
+        "spearman_p": 0.4469157242957141
+      },
+      "rg3_stability_groups_pct": {
+        "A": 0.83,
+        "B": 0.0,
+        "C": 13.06,
+        "D": 86.11
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.2790971525913841,
+          0.265039873236066,
+          0.2937544465285406
+        ],
+        "AC": [
+          0.6918344907407408,
+          0.6621377751139036,
+          0.7198266231261022
+        ],
+        "RC": [
+          0.1126593468260135,
+          0.09306704445246113,
+          0.13154638590576093
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 11.08,
+        "rel_deletion": 87.89,
+        "rel_reversal": 0.05,
+        "rel_substitution": 0.33,
+        "rel_spatial_corruption": 0.52,
+        "rel_interaction_corruption": 0.05,
+        "rel_generalization": 0.09
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.3239,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 238,
+          "total": 352,
+          "rate": 0.6761
+        },
+        "CI": {
+          "ok": 0,
+          "total": 505,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 251,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 1022,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.548,
+        "novel_exact_recall": 0.2493,
+        "novel_superclass_recall": 0.2506,
+        "familiar_substitution_rate": 0.1566
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 6,
+          "total": 30,
+          "rate": 0.2
+        },
+        "SU": {
+          "ok": 70,
+          "total": 345,
+          "rate": 0.2029
+        },
+        "US": {
+          "ok": 13,
+          "total": 135,
+          "rate": 0.0963
+        },
+        "UU": {
+          "ok": 149,
+          "total": 1662,
+          "rate": 0.0897
+        }
+      }
+    }
+  },
+  "by_attack": {
+    "CoA-100": {
+      "n_rows": 600,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.037396426111438695,
+        "pearson_p": 0.36049026507402904,
+        "spearman_rho": 0.013274790063184478,
+        "spearman_p": 0.7455588841551644
+      },
+      "rg3_stability_groups_pct": {
+        "A": 25.0,
+        "B": 3.0,
+        "C": 19.5,
+        "D": 52.5
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.4643556929477646,
+          0.4376622959964872,
+          0.48849734292767566
+        ],
+        "AC": [
+          0.7100308090828924,
+          0.6830610201719577,
+          0.7389381048831569
+        ],
+        "RC": [
+          0.18276785251785252,
+          0.15975634596884594,
+          0.208729864001739
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 18.59,
+        "rel_deletion": 80.09,
+        "rel_reversal": 0.05,
+        "rel_substitution": 0.42,
+        "rel_spatial_corruption": 0.58,
+        "rel_interaction_corruption": 0.21,
+        "rel_generalization": 0.05
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.2906,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 354,
+          "total": 499,
+          "rate": 0.7094
+        },
+        "CI": {
+          "ok": 0,
+          "total": 490,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 241,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 669,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.6518,
+        "novel_exact_recall": 0.3439,
+        "novel_superclass_recall": 0.3447,
+        "familiar_substitution_rate": 0.1878
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 32,
+          "total": 84,
+          "rate": 0.381
+        },
+        "SU": {
+          "ok": 115,
+          "total": 421,
+          "rate": 0.2732
+        },
+        "US": {
+          "ok": 18,
+          "total": 133,
+          "rate": 0.1353
+        },
+        "UU": {
+          "ok": 194,
+          "total": 1281,
+          "rate": 0.1514
+        }
+      }
+    },
+    "FGSM": {
+      "n_rows": 600,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": 0.04878869092004432,
+        "pearson_p": 0.23275481749198934,
+        "spearman_rho": 0.005209629440025323,
+        "spearman_p": 0.8986680616615267
+      },
+      "rg3_stability_groups_pct": {
+        "A": 25.67,
+        "B": 3.0,
+        "C": 17.67,
+        "D": 53.67
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.46763505785449355,
+          0.4442703263805547,
+          0.49408051175257806
+        ],
+        "AC": [
+          0.7045985670194004,
+          0.6780191275352734,
+          0.732206498015873
+        ],
+        "RC": [
+          0.17110475635475636,
+          0.14777422577422575,
+          0.19425143999519
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 17.8,
+        "rel_deletion": 80.73,
+        "rel_reversal": 0.16,
+        "rel_substitution": 0.58,
+        "rel_spatial_corruption": 0.47,
+        "rel_interaction_corruption": 0.16,
+        "rel_generalization": 0.11
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.2735,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 340,
+          "total": 468,
+          "rate": 0.7265
+        },
+        "CI": {
+          "ok": 0,
+          "total": 499,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 227,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 705,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.6534,
+        "novel_exact_recall": 0.3354,
+        "novel_superclass_recall": 0.3372,
+        "familiar_substitution_rate": 0.2061
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 22,
+          "total": 84,
+          "rate": 0.2619
+        },
+        "SU": {
+          "ok": 114,
+          "total": 421,
+          "rate": 0.2708
+        },
+        "US": {
+          "ok": 20,
+          "total": 133,
+          "rate": 0.1504
+        },
+        "UU": {
+          "ok": 185,
+          "total": 1281,
+          "rate": 0.1444
+        }
+      }
+    },
+    "PGD-20": {
+      "n_rows": 1560,
+      "rg3_caption_vs_graph_corr": {
+        "pearson_r": -0.028973550213328238,
+        "pearson_p": 0.2527537410815373,
+        "spearman_rho": -0.08313600964530901,
+        "spearman_p": 0.001013802666379882
+      },
+      "rg3_stability_groups_pct": {
+        "A": 51.73,
+        "B": 3.97,
+        "C": 11.92,
+        "D": 32.37
+      },
+      "rg4_component_ci": {
+        "OC": [
+          0.626048687408315,
+          0.6073995865580641,
+          0.6459581877612266
+        ],
+        "AC": [
+          0.7473024352191018,
+          0.7274003251763669,
+          0.7656076007326007
+        ],
+        "RC": [
+          0.25985428745044126,
+          0.24030419753857252,
+          0.28149096042846045
+        ]
+      },
+      "rg5_relation_taxonomy_pct": {
+        "rel_preservation": 29.08,
+        "rel_deletion": 69.3,
+        "rel_reversal": 0.2,
+        "rel_substitution": 0.49,
+        "rel_spatial_corruption": 0.45,
+        "rel_interaction_corruption": 0.37,
+        "rel_generalization": 0.12
+      },
+      "rg5_p_rel_fail_given_entities_ok": 0.1583,
+      "rg8_conditional_relation_reliability": {
+        "CC": {
+          "ok": 718,
+          "total": 853,
+          "rate": 0.8417
+        },
+        "CI": {
+          "ok": 0,
+          "total": 598,
+          "rate": 0.0
+        },
+        "IC": {
+          "ok": 0,
+          "total": 264,
+          "rate": 0.0
+        },
+        "II": {
+          "ok": 0,
+          "total": 744,
+          "rate": 0.0
+        }
+      },
+      "rg9_rg10_openset": {
+        "seen_recall": 0.7368,
+        "novel_exact_recall": 0.419,
+        "novel_superclass_recall": 0.42,
+        "familiar_substitution_rate": 0.1771
+      },
+      "rg11_openset_relation_quadrants": {
+        "SS": {
+          "ok": 74,
+          "total": 176,
+          "rate": 0.4205
+        },
+        "SU": {
+          "ok": 259,
+          "total": 673,
+          "rate": 0.3848
+        },
+        "US": {
+          "ok": 51,
+          "total": 173,
+          "rate": 0.2948
+        },
+        "UU": {
+          "ok": 334,
+          "total": 1457,
+          "rate": 0.2292
+        }
+      }
+    }
+  }
+}

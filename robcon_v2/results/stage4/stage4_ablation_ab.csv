@@ -1,0 +1,11 @@
+variant,ACC,ACC_ci_lo,ACC_ci_hi,graph_F1,dep_violation_rate
+A1_Full_ROBCON,0.374,0.3372,0.4103,0.2571,0.0
+A2_No_Attack_Unc,0.3856,0.3509,0.4228,0.2572,0.0
+A3_No_OpenSet_Gen,0.4864,0.4498,0.5232,0.3769,0.0
+A4_No_Dependency_Coupling,0.3624,0.3281,0.399,0.2481,0.0531
+A5_No_Rel_Feedback,0.3633,0.3281,0.4009,0.2459,0.0
+A6_No_Generalize_State,0.4864,0.4498,0.5232,0.3769,0.0
+A7_No_Reject_State,0.387,0.3541,0.4214,0.2611,0.0
+A9_No_Clean_Ref,0.3333,0.3333,0.3333,0.15,0.0
+B1_Fixed_Threshold,0.4744,0.4422,0.5067,0.3471,0.0683
+B7_Weighted_Rel_Filter,0.3633,0.3281,0.4009,0.2459,0.0
